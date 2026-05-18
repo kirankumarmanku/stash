@@ -45,3 +45,31 @@ commands:
   help: |-
     Generate bash completions
     Usage: eval "$(stash completions)"
+
+- name: pull-all
+  help: Pull all notes from an Apple Notes folder to a local directory
+  args: []
+  flags:
+  - long: --folder
+    short: -f
+    arg: folder
+    required: true
+    help: Apple Notes folder name to pull from
+  - long: --output
+    short: -o
+    arg: output
+    help: Local directory to write .md files (default: current directory)
+
+- name: sync
+  help: Bidirectional sync - push local changes and pull new notes from Apple Notes
+  args: []
+  flags:
+  - long: --folder
+    short: -f
+    arg: folder
+    required: true
+    help: Apple Notes folder name to sync with
+  - long: --dir
+    short: -d
+    arg: dir
+    help: Local directory containing .md files (default: current directory)
